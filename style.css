@@ -1,0 +1,132 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth; /* enables smooth scroll */
+}
+
+/* Navigation Menu */
+nav {
+  position: sticky;
+  top: 0;
+  background-color: #1e3c72;
+  padding: 10px 0;
+  z-index: 100;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav li {
+  margin: 0 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1em;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffeb3b;
+  font-weight: bold;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 2.8em;
+  margin-bottom: 20px;
+  font-family: 'Georgia', serif;
+}
+
+header img {
+  width: 300px;
+  max-width: 90%;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+header img:hover {
+  transform: scale(1.05);
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+section h2 {
+  color: #1e3c72;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.about p, .legacy p {
+  text-align: justify;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.admire ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.admire li {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+/* Quote styling */
+.quote {
+  font-style: italic;
+  font-size: 1.3em;
+  text-align: center;
+  color: #0d47a1;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e3c72;
+  color: white;
+  margin-top: 40px;
+  border-radius: 0 0 15px 15px;
+}
+
+/* Fade-in effect */
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
